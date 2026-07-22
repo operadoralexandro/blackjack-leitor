@@ -1,0 +1,12 @@
+BLACKJACK AUTOMATICO V2.9
+
+1. Execute INSTALAR_LEITOR.bat uma vez.
+2. Abra ABRIR_AUTOMATICO_V2_9.bat.
+3. Clique SELECIONAR MESA e marque somente toda a mesa inferior.
+4. Clique INICIAR AO VIVO.
+5. Calibre os 13 valores: clique num candidato, escolha A/2/.../K e clique ENSINAR.
+
+O programa detecta os circulos com fichas, considera esses assentos ativos e
+agrupa as cartas proximas. Nao desenha caixas sobre a transmissao.
+
+As probabilidades usam as cartas reconhecidas; nao preveem com certeza a proxima carta.

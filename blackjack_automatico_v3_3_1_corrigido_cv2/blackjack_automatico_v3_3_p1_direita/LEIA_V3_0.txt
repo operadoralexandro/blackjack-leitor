@@ -1,0 +1,16 @@
+BLACKJACK AUTOMATICO V3.0 — RECONHECIMENTO INTERNO
+
+1. Execute INSTALAR_LEITOR.bat uma vez.
+2. Abra ABRIR_AUTOMATICO_V3_0.bat.
+3. Clique em SELECIONAR MESA e marque somente a mesa inferior.
+4. Clique em INICIAR AO VIVO.
+
+Nao existe calibracao: o programa ja inclui um reconhecedor dos 13 valores.
+Ele detecta fichas para descobrir os assentos ativos, agrupa as cartas por
+jogador e so registra uma leitura confirmada em quadros consecutivos.
+
+Confira visualmente as maos mostradas no painel. Animacoes, baixa resolucao,
+oclusao ou mudanca no desenho da transmissao podem causar leituras erradas.
+Use LIMPAR RODADA ao mudar de rodada e NOVO SHOE apenas depois de embaralhar.
+
+Esta ferramenta calcula maos e contagens; nao preve qual carta sera distribuida.

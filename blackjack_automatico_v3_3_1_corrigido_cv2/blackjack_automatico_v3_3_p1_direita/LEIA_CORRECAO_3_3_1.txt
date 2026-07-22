@@ -1,0 +1,7 @@
+CORRECAO 3.3.1
+
+- Corrigido erro: module 'cv2' has no attribute 'HOGDescriptor'.
+- O reconhecedor agora calcula as caracteristicas internamente com NumPy.
+- A ordem da mesa permanece P1 na direita e P2-P7 seguindo para a esquerda.
+
+Execute ABRIR_AUTOMATICO_V3_0.bat normalmente.

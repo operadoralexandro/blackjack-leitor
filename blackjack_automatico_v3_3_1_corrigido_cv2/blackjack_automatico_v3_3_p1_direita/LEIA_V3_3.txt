@@ -1,0 +1,10 @@
+BLACKJACK AUTOMATICO v3.3 - P1 A DIREITA
+
+1. Extraia tudo em uma pasta nova.
+2. Execute INSTALAR_LEITOR.bat somente se for a primeira instalacao.
+3. Abra ABRIR_AUTOMATICO_V3_0.bat.
+4. Selecione somente a mesa inferior completa.
+5. P1 e sempre o primeiro assento da direita; P2 a P7 seguem para a esquerda.
+
+Esta versao nao usa a ficha para decidir a quem pertence uma carta. Leituras
+duvidosas sao recusadas em vez de aparecerem como valores com 99%.

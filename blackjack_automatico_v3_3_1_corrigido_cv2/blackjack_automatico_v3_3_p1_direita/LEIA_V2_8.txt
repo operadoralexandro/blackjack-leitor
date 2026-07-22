@@ -1,0 +1,12 @@
+BLACKJACK AUTOMATICO v2.8 - AREA INTEIRA
+
+1. Execute INSTALAR_LEITOR.bat na primeira vez.
+2. Abra ABRIR_AUTOMATICO_V2_8.bat.
+3. Clique SELECIONAR MESA.
+4. Marque toda a mesa inferior, sem incluir o video superior.
+5. Clique INICIAR AO VIVO.
+
+Nao existem caixas flutuantes. O programa usa posicoes internas invisiveis para
+separar CR e P1-P7. A area escolhida fica salva.
+
+Na primeira utilizacao, ensine os 13 valores selecionando os candidatos na lista.
